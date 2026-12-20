@@ -1,0 +1,14 @@
+{
+  "url": "https://www.douyin.com/note/1000000000000000002",
+  "awemeId": "1000000000000000002",
+  "desc": "示例日常（合成数据）：虚构测试号码 13800000000，仅用于演示规则命中与证据卡，请勿拨打",
+  "createTime": 1767500000,
+  "mediaType": 2,
+  "stats": {"diggCount": 8, "commentCount": 1, "shareCount": 0, "collectCount": 0},
+  "hashtags": [],
+  "images": [],
+  "video": {"duration_sec": 0, "play": [], "cover": []},
+  "comments": [
+    {"user": "示例评论者B", "user_url": "//www.douyin.com/user/DEMO_B", "text": "好看", "meta": "3天前·示例省", "likes": "0", "is_reply": false}
+  ]
+}

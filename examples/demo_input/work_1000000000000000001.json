@@ -1,0 +1,15 @@
+{
+  "url": "https://www.douyin.com/note/1000000000000000001",
+  "awemeId": "1000000000000000001",
+  "desc": "示例临摹作品（合成数据）",
+  "createTime": 1767240000,
+  "mediaType": 2,
+  "stats": {"diggCount": 12, "commentCount": 2, "shareCount": 0, "collectCount": 1},
+  "hashtags": ["手绘", "临摹"],
+  "images": [],
+  "video": {"duration_sec": 0, "play": [], "cover": []},
+  "comments": [
+    {"user": "示例评论者A", "user_url": "//www.douyin.com/user/DEMO_A", "text": "熬夜画家", "meta": "1周前·示例省", "likes": "1", "is_reply": false},
+    {"user": "示例画手（合成数据）作者", "user_url": "//www.douyin.com/user/DEMO_SEC_UID", "text": "谢谢喜欢～", "meta": "1周前·示例省", "likes": "0", "is_reply": true}
+  ]
+}

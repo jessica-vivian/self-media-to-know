@@ -1,0 +1,5 @@
+Pillow>=10.0.0
+PyYAML>=6.0
+requests>=2.31.0
+# 可选：提供内置 ffmpeg，用于视频抽帧
+# imageio-ffmpeg>=0.5.0

@@ -1,0 +1,18 @@
+# 输出与真实账号数据（含隐私信息，严禁提交）
+output/
+*.local/
+data.local/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Editors / OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

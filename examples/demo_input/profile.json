@@ -1,0 +1,29 @@
+{
+  "platform": "douyin",
+  "collected_at": "2026-01-01 12:00 (UTC+8)",
+  "profile_url": "https://www.douyin.com/user/DEMO_SEC_UID",
+  "uid": "10000000001",
+  "sec_uid": "DEMO_SEC_UID",
+  "nickname": "示例画手（合成数据）",
+  "douyin_id": "demo_artist",
+  "ip_location": "示例省",
+  "age_text": "22岁",
+  "bio": "画画与日常（本文件为合成示例，不对应真实账号）",
+  "avatar_url": "",
+  "stats": {
+    "following": 10,
+    "followers": 100,
+    "likes_received": "1.2万",
+    "works_count": 2,
+    "likes_given": "500"
+  },
+  "coverage": {
+    "login_state": "未登录（示例）",
+    "visible_works": 2,
+    "claimed_works": 2,
+    "extra_by_link": 0,
+    "total_collected_works": 2,
+    "gate_note": "合成示例，无登录门槛。",
+    "comments_note": "合成示例，评论均为虚构。"
+  }
+}
