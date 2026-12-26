@@ -1,9 +1,25 @@
 # Self Media to Know
 
-> 输入一个抖音公开链接，溯源原作者，采集公开主页/作品/评论，输出「人物画像 + 个人隐私泄露审计」的可复现 Skill。
+> 面向创作者的本地隐私自查工具，帮助检查本人或明确授权账号的内容是否无意间泄露个人信息。
+>
+> **Local privacy self-audit for creators**, with synthetic examples and private reports.
+>
+> 仅用于本人或获得明确授权的账号；公开可见不等于已获授权。 / Use only with your own or explicitly authorized accounts.
 
 [![Skill](https://img.shields.io/badge/type-Agent%20Skill-blue)](#)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+
+## 流程演示 / Workflow preview
+
+以下是使用虚构数据的概念流程，不是实测截图。 / Illustrative workflow using synthetic data, not a measured result.
+
+```mermaid
+flowchart LR
+  A[虚构创作者内容 / Synthetic content] --> B[本地隐私风险检查 / Privacy review]
+  B --> C[脱敏报告 / Redacted summary]
+```
+
+现有虚构输入格式示例：[`examples/demo_input/`](examples/demo_input/)。
 
 ## 它做什么
 
@@ -57,7 +73,7 @@ pip install imageio-ffmpeg
 
 对 Agent 说：
 
-> 用 Self Media to Know 分析这个抖音链接：`https://v.douyin.com/...`
+> 用 Self Media to Know 自查我本人或明确授权的账号：`https://v.douyin.com/...`
 
 Agent 按 `SKILL.md` 和 `references/collect_playbook.md`：
 
@@ -157,17 +173,11 @@ data/
 - 报告正文完整展示敏感命中内容（用于本人核对真实性）并标红；含敏感数据的输出目录请勿提交公开仓库（`.gitignore` 已默认忽略 `output/`）。
 - 本项目不提供法律/心理/身份认定意见；画像结论仅为公开信息整理，不能替代事实核验。
 
-## 测试与验证
+## 测试与验证 / Test data
 
-本仓库在 APPLESEED（Windows / Python 3.12）用测试链接完整跑通过一次：
+仓库提供[虚构测试数据](examples/demo_input/)，用于检查输入格式。真实账号链接、测试记录和生成报告仅保留在本机，不随仓库发布。
 
-- 测试入口：`https://v.douyin.com/CIeVB9BvfQ4/` → `note/7528974122971401529`（作者：小则又沐风）
-- 采集结果：主页可见 18 条 + 链接补采 1 条 = 19/49 条；评论实抓 21 条（页面计数 24 条）
-- 输出校验：`smtk.py validate` 返回 `{"ok": true, "errors": []}`
-- 隐私命中：1 项（W06 交通违法处理截图，已生成 `sensitive_evidence/S01_traffic_violation_screenshot.png`）
-- 产物：`人物画像报告.md/.html`、4 个 CSV、2 张联系表、6 帧视频抽帧
-
-> 测试输出含真实账号信息，仅保留在本机，不随仓库发布；仓库只带代码与脱敏说明。复现你自己的测试时，请把输出目录放在 `output/`（已被 `.gitignore` 忽略）。
+Synthetic examples illustrate the input format. Real account links, test records and generated reports must remain local and must not be published with the repository.
 
 ## 许可
 
